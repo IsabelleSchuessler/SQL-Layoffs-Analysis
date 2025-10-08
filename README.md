@@ -81,3 +81,12 @@ Company_Year_Rank AS (
 SELECT *
 FROM Company_Year_Rank
 WHERE Ranking <= 5;
+
+
+🧠 What I Learned
+
+How to clean real-world messy data using SQL.
+
+Importance of standardizing fields before analysis.
+
+How to summarize trends by company, country, and time period.
