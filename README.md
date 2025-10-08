@@ -83,7 +83,8 @@ FROM Company_Year_Rank
 WHERE Ranking <= 5;
 
 
-🧠 What I Learned
+---
+# 🧠 What I Learned
 
 How to clean real-world messy data using SQL.
 
